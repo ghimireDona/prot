@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Send Me a Message</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">[ Home ]</a>
+        <a href="projects.html">[ Projects ]</a>
+        <a href="contact.html" class="active">[ Contact ]</a>
+    </nav>
+
+    <section>
+        <h1>contact</h1>
+        
+        <p>Type your name and your message below. It will open your email to send it to me if it works. </p>
+        <form action="mailto:ghimireanupam81@gmail.com" method="GET">
+            <p>
+                <label for="name">My Name: </label>
+                <input type="text" id="name" name="subject" placeholder="Your name here" required>
+            </p>
+            
+            <p>
+                <label>Complain or smt: </label>
+                <textarea id="message" name="body" rows="6" placeholder="Your message here" required></textarea>
+            </p>
+            
+            <p>
+                <button type="submit">SEND EMAIL</button>
+            </p>
+        </form>
+    </section>
+
+
+</body>
+</html>
